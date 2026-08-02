@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindPulse AI | Student Mental Wellness Assessment</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="ai-pulse-ring"></div>
+            <i class="fa-solid fa-brain-circuit loader-icon"></i>
+            <h2>Initializing AI Well-being System...</h2>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation Bar -->
+    <header id="header" class="glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-brain"></i>
+                <span>MindPulse AI</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="features.html">Features</a>
+                <a href="assessment.html">Assessment</a>
+                <a href="resources.html">Resources</a>
+                <a href="tracker.html">Tracker</a>
+                <a href="faq.html">FAQ</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="assessment.html" class="btn-primary-sm">Start Screening</a>
+                <button id="mobile-menu-btn" aria-label="Mobile Menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-animation">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="badge-pill">
+                <i class="fa-solid fa-sparkles"></i> Official Student Wellness Platform from Sabahis Comprehensive High School
+            </div>
+            <h1 class="hero-title">
+                Student Mental <br>
+                <span class="typewriter-text" data-words='["Wellness Assessment", "Support Hub", "Daily Reflection"]'></span>
+            </h1>
+            <p class="hero-subtitle">
+                A secure, student-friendly platform designed to help students from Sabahis Comprehensive High School reflect on their well-being, understand their stress level, and access supportive resources with confidence.
+            </p>
+            <div class="hero-buttons">
+                <a href="assessment.html" class="btn-glow">
+                    <span>Start Assessment</span> <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="about.html" class="btn-outline">
+                    <span>Learn More</span> <i class="fa-solid fa-circle-info"></i>
+                </a>
+            </div>
+            <div class="badge-pill" style="margin-top: 1rem; background: rgba(255,255,255,0.08);">
+                <i class="fa-solid fa-users"></i> Created by Group 2, PR2
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <h3 class="counter" data-target="20">0</h3><span class="symbol"> Q</span>
+                    <p>Student Questions</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="3">0</h3><span class="symbol"> Levels</span>
+                    <p>Stress Results</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="1">0</h3><span class="symbol"> Page</span>
+                    <p>Support Hub</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-container">
+        <div class="section-header">
+            <h2>About This Project</h2>
+            <p>This website offers a student-friendly mental wellness screening experience focused on awareness, reflection, and healthy support habits.</p>
+        </div>
+        <div class="glass-card" style="padding: 2rem; text-align: left;">
+            <p>The assessment is designed to help senior high school students better understand their stress patterns and access practical coping strategies in a calm, supportive environment.</p>
+            <p style="margin-top: 0.75rem;">It includes a confidential screening, personalized results, daily wellness tips, and guidance to reach out for help when it is needed.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-container alt-bg">
+        <div class="section-header">
+            <h2>Platform Features</h2>
+            <p>Engineered for seamless navigation, security, and intuitive guidance</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card scroll-reveal"><i class="fa-solid fa-brain"></i><h4>AI Assessment</h4><p>Algorithm-driven scoring engine evaluating daily emotional indicators.</p></div>
+            <div class="feature-card scroll-reveal"><i class="fa-solid fa-user-secret"></i><h4>Confidential Screening</h4><p>Data privacy first design safeguarding user inputs locally.</p></div>
+            <div class="feature-card scroll-reveal"><i class="fa-solid fa-chart-line"></i><h4>Personalized Insights</h4><p>Dynamic feedback customized directly to emotional health scores.</p></div>
+            <div class="feature-card scroll-reveal"><i class="fa-solid fa-gauge-high"></i><h4>Student Dashboard</h4><p>Real-time analytics tracker summarizing wellness journeys.</p></div>
+            <div class="feature-card scroll-reveal"><i class="fa-solid fa-book-medical"></i><h4>Mental Health Resources</h4><p>Curated articles, guides, and professional coping exercises.</p></div>
+            <div class="feature-card scroll-reveal"><i class="fa-solid fa-headset"></i><h4>Counselor Support</h4><p>Direct routes and protocols to connect with school counselors.</p></div>
+            <div class="feature-card scroll-reveal"><i class="fa-solid fa-lock"></i><h4>Privacy Protection</h4><p>Encrypted local storage preventing unnecessary third-party leaks.</p></div>
+            <div class="feature-card scroll-reveal"><i class="fa-solid fa-mobile-screen"></i><h4>Easy Accessibility</h4><p>Fully responsive design optimized for mobile, tablet, and desktop.</p></div>
+        </div>
+    </section>
+
+    <!-- Self-Assessment Section -->
+    <section id="assessment" class="section-container">
+        <div class="section-header">
+            <h2>AI Self-Assessment Screening</h2>
+            <p>Answer the following statements honestly based on your experiences over the past two weeks.</p>
+            <p class="disclaimer-note" style="margin-top: 0.7rem;"><i class="fa-solid fa-brain"></i> These items are adapted from widely used student wellness indicators and expert-informed school counseling frameworks for early self-awareness.</p>
+        </div>
+        
+        <div class="assessment-wrapper glass-card">
+            <div class="assessment-progress-bar">
+                <div id="assessment-progress-fill" style="width: 5%;"></div>
+            </div>
+            
+            <form id="assessment-form">
+                <div class="question-step active" data-step="1">
+                    <span class="q-number">Question 1 of 20</span>
+                    <h3>Do you manage school stress without feeling completely overwhelmed?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q1" value="1" required> Never</label>
+                        <label><input type="radio" name="q1" value="2"> Rarely</label>
+                        <label><input type="radio" name="q1" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q1" value="4"> Often</label>
+                        <label><input type="radio" name="q1" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="2">
+                    <span class="q-number">Question 2 of 20</span>
+                    <h3>Do you get enough sleep to feel rested and ready for school?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q2" value="1" required> Never</label>
+                        <label><input type="radio" name="q2" value="2"> Rarely</label>
+                        <label><input type="radio" name="q2" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q2" value="4"> Often</label>
+                        <label><input type="radio" name="q2" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="3">
+                    <span class="q-number">Question 3 of 20</span>
+                    <h3>Do you feel motivated to complete your schoolwork and responsibilities?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q3" value="1" required> Never</label>
+                        <label><input type="radio" name="q3" value="2"> Rarely</label>
+                        <label><input type="radio" name="q3" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q3" value="4"> Often</label>
+                        <label><input type="radio" name="q3" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="4">
+                    <span class="q-number">Question 4 of 20</span>
+                    <h3>Is focusing on school tasks difficult when you feel tired or distracted?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q4" value="1" required> Never</label>
+                        <label><input type="radio" name="q4" value="2"> Rarely</label>
+                        <label><input type="radio" name="q4" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q4" value="4"> Often</label>
+                        <label><input type="radio" name="q4" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="5">
+                    <span class="q-number">Question 5 of 20</span>
+                    <h3>Do you feel supported by your friends, family, or teachers when you are struggling?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q5" value="1" required> Never</label>
+                        <label><input type="radio" name="q5" value="2"> Rarely</label>
+                        <label><input type="radio" name="q5" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q5" value="4"> Often</label>
+                        <label><input type="radio" name="q5" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="6">
+                    <span class="q-number">Question 6 of 20</span>
+                    <h3>Do you express your emotions in healthy ways instead of bottling them up?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q6" value="1" required> Never</label>
+                        <label><input type="radio" name="q6" value="2"> Rarely</label>
+                        <label><input type="radio" name="q6" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q6" value="4"> Often</label>
+                        <label><input type="radio" name="q6" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="7">
+                    <span class="q-number">Question 7 of 20</span>
+                    <h3>Do you feel hopeful about your future and your ability to succeed in school?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q7" value="1" required> Never</label>
+                        <label><input type="radio" name="q7" value="2"> Rarely</label>
+                        <label><input type="radio" name="q7" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q7" value="4"> Often</label>
+                        <label><input type="radio" name="q7" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="8">
+                    <span class="q-number">Question 8 of 20</span>
+                    <h3>Do you feel mentally drained or emotionally exhausted in your daily life?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q8" value="1" required> Never</label>
+                        <label><input type="radio" name="q8" value="2"> Rarely</label>
+                        <label><input type="radio" name="q8" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q8" value="4"> Often</label>
+                        <label><input type="radio" name="q8" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="9">
+                    <span class="q-number">Question 9 of 20</span>
+                    <h3>Do setbacks affect your confidence and motivation in a negative way?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q9" value="1" required> Never</label>
+                        <label><input type="radio" name="q9" value="2"> Rarely</label>
+                        <label><input type="radio" name="q9" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q9" value="4"> Often</label>
+                        <label><input type="radio" name="q9" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="10">
+                    <span class="q-number">Question 10 of 20</span>
+                    <h3>Do you know where to seek help when you feel emotionally overloaded?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q10" value="1" required> Never</label>
+                        <label><input type="radio" name="q10" value="2"> Rarely</label>
+                        <label><input type="radio" name="q10" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q10" value="4"> Often</label>
+                        <label><input type="radio" name="q10" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="11">
+                    <span class="q-number">Question 11 of 20</span>
+                    <h3>Do you feel calm and steady during busy school days?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q11" value="1" required> Never</label>
+                        <label><input type="radio" name="q11" value="2"> Rarely</label>
+                        <label><input type="radio" name="q11" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q11" value="4"> Often</label>
+                        <label><input type="radio" name="q11" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="12">
+                    <span class="q-number">Question 12 of 20</span>
+                    <h3>Do you enjoy free time without feeling guilty or pressured?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q12" value="1" required> Never</label>
+                        <label><input type="radio" name="q12" value="2"> Rarely</label>
+                        <label><input type="radio" name="q12" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q12" value="4"> Often</label>
+                        <label><input type="radio" name="q12" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="13">
+                    <span class="q-number">Question 13 of 20</span>
+                    <h3>Does asking for help feel easy when you feel mentally tired or overwhelmed?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q13" value="1" required> Never</label>
+                        <label><input type="radio" name="q13" value="2"> Rarely</label>
+                        <label><input type="radio" name="q13" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q13" value="4"> Often</label>
+                        <label><input type="radio" name="q13" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="14">
+                    <span class="q-number">Question 14 of 20</span>
+                    <h3>Do you feel that your personal worth is not determined only by grades or performance?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q14" value="1" required> Never</label>
+                        <label><input type="radio" name="q14" value="2"> Rarely</label>
+                        <label><input type="radio" name="q14" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q14" value="4"> Often</label>
+                        <label><input type="radio" name="q14" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="15">
+                    <span class="q-number">Question 15 of 20</span>
+                    <h3>Do you maintain healthy routines even during stressful weeks?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q15" value="1" required> Never</label>
+                        <label><input type="radio" name="q15" value="2"> Rarely</label>
+                        <label><input type="radio" name="q15" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q15" value="4"> Often</label>
+                        <label><input type="radio" name="q15" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="16">
+                    <span class="q-number">Question 16 of 20</span>
+                    <h3>Do you feel connected to positive people and activities in your life?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q16" value="1" required> Never</label>
+                        <label><input type="radio" name="q16" value="2"> Rarely</label>
+                        <label><input type="radio" name="q16" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q16" value="4"> Often</label>
+                        <label><input type="radio" name="q16" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="17">
+                    <span class="q-number">Question 17 of 20</span>
+                    <h3>Do mistakes make you feel hopeless or discouraged?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q17" value="1" required> Never</label>
+                        <label><input type="radio" name="q17" value="2"> Rarely</label>
+                        <label><input type="radio" name="q17" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q17" value="4"> Often</label>
+                        <label><input type="radio" name="q17" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="18">
+                    <span class="q-number">Question 18 of 20</span>
+                    <h3>Are you able to take breaks and rest without feeling like you are falling behind?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q18" value="1" required> Never</label>
+                        <label><input type="radio" name="q18" value="2"> Rarely</label>
+                        <label><input type="radio" name="q18" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q18" value="4"> Often</label>
+                        <label><input type="radio" name="q18" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="19">
+                    <span class="q-number">Question 19 of 20</span>
+                    <h3>Do you know healthy ways to deal with worry or pressure?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q19" value="1" required> Never</label>
+                        <label><input type="radio" name="q19" value="2"> Rarely</label>
+                        <label><input type="radio" name="q19" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q19" value="4"> Often</label>
+                        <label><input type="radio" name="q19" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="question-step" data-step="20">
+                    <span class="q-number">Question 20 of 20</span>
+                    <h3>Do you feel prepared to handle challenges in school and in life?</h3>
+                    <div class="options-group">
+                        <label><input type="radio" name="q20" value="1" required> Never</label>
+                        <label><input type="radio" name="q20" value="2"> Rarely</label>
+                        <label><input type="radio" name="q20" value="3"> Sometimes</label>
+                        <label><input type="radio" name="q20" value="4"> Often</label>
+                        <label><input type="radio" name="q20" value="5"> Always</label>
+                    </div>
+                </div>
+
+                <div class="assessment-controls">
+                    <button type="button" id="prev-btn" class="btn-secondary" disabled><i class="fa-solid fa-arrow-left"></i> Previous</button>
+                    <button type="button" id="next-btn" class="btn-primary">Next <i class="fa-solid fa-arrow-right"></i></button>
+                    <button type="submit" id="submit-btn" class="btn-glow" style="display: none;"><i class="fa-solid fa-wand-magic-sparkles"></i> Generate AI Insight</button>
+                </div>
+            </form>
+
+            <!-- AI Wellness Result Display Container -->
+            <div id="ai-result-container" class="hidden-result">
+                <div class="result-header">
+                    <div class="circle-score-wrapper">
+                        <svg class="progress-ring" width="120" height="120">
+                            <circle class="progress-ring__circle-bg" stroke="var(--border-color)" stroke-width="10" fill="transparent" r="50" cx="60" cy="60"/>
+                            <circle class="progress-ring__circle" id="score-ring" stroke="var(--primary-color)" stroke-width="10" stroke-dasharray="314" stroke-dashoffset="314" stroke-linecap="round" fill="transparent" r="50" cx="60" cy="60"/>
+                        </svg>
+                        <div class="score-number-text"><span id="final-score">0</span><small>/100</small></div>
+                    </div>
+                    <div class="result-title-meta">
+                        <span id="ai-status-badge" class="status-badge">Processing...</span>
+                        <h3 id="result-category-title">Analyzing Score...</h3>
+                    </div>
+                </div>
+                <div class="result-body">
+                    <div class="insight-box">
+                        <h4><i class="fa-solid fa-robot"></i> AI Wellness Insight</h4>
+                        <p id="ai-insight-text">Generating tailored evaluation feedback based on student wellness matrices...</p>
+                    </div>
+                    <div class="recommendations-box">
+                        <h4><i class="fa-solid fa-list-check"></i> Personalized Self-Care Recommendations</h4>
+                        <ul id="recommendations-list"></ul>
+                    </div>
+
+                    <p class="disclaimer-note"><i class="fa-solid fa-triangle-exclamation"></i> Note: This screening is automated for educational awareness and is not a clinical psychological evaluation.</p>
+                    <button type="button" id="retake-btn" class="btn-secondary"><i class="fa-solid fa-rotate-right"></i> Retake Assessment</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources" class="section-container alt-bg">
+        <div class="section-header" style="margin-top: 0; margin-bottom: 1.5rem;">
+            <h2>Mental Health Resources & Daily Tips</h2>
+            <p>Expandable guides and instant randomized self-care wellness strategies</p>
+        </div>
+
+        <div class="daily-tip-box glass-card">
+            <div class="tip-header">
+                <h3><i class="fa-solid fa-lightbulb"></i> Daily AI Wellness Tip Generator</h3>
+                <button id="generate-tip-btn" class="btn-primary-sm">Generate Tip</button>
+            </div>
+            <p id="daily-tip-display">Click the button above to load today's randomized Senior High School coping strategy tip.</p>
+        </div>
+
+        <div class="resources-grid">
+            <div class="resource-card glass-card">
+                <div class="res-title"><h4>Stress Management</h4><i class="fa-solid fa-chevron-down"></i></div>
+                <div class="res-content"><p>Identify academic triggers, practice time chunking, and utilize the Pomodoro technique to break large requirements down into manageable 25-minute sprints.</p></div>
+            </div>
+            <div class="resource-card glass-card">
+                <div class="res-title"><h4>Healthy Sleep Hygiene</h4><i class="fa-solid fa-chevron-down"></i></div>
+                <div class="res-content"><p>Aim for 8 hours of quality rest. Power down electronic screens at least 45 minutes before bedtime to support natural melatonin production.</p></div>
+            </div>
+            <div class="resource-card glass-card">
+                <div class="res-title"><h4>Physical Exercise</h4><i class="fa-solid fa-chevron-down"></i></div>
+                <div class="res-content"><p>Engage in at least 30 minutes of moderate activity like walking, stretching, or sports to release endorphins and reduce systemic stress.</p></div>
+            </div>
+            <div class="resource-card glass-card">
+                <div class="res-title"><h4>Healthy Nutrition & Hydration</h4><i class="fa-solid fa-chevron-down"></i></div>
+                <div class="res-content"><p>Maintain stable blood sugar levels by eating balanced meals and drinking sufficient water throughout your school day.</p></div>
+            </div>
+            <div class="resource-card glass-card">
+                <div class="res-title"><h4>Mindfulness & Meditation</h4><i class="fa-solid fa-chevron-down"></i></div>
+                <div class="res-content"><p>Spend 5 minutes daily focusing entirely on breath awareness to ground your thoughts and center your mental attention.</p></div>
+            </div>
+            <div class="resource-card glass-card">
+                <div class="res-title"><h4>Deep Breathing Techniques</h4><i class="fa-solid fa-chevron-down"></i></div>
+                <div class="res-content"><p>Try Box Breathing: Inhale for 4 seconds, hold for 4 seconds, exhale for 4 seconds, and hold empty for 4 seconds to lower heart rate.</p></div>
+            </div>
+            <div class="resource-card glass-card">
+                <div class="res-title"><h4>Time Management</h4><i class="fa-solid fa-chevron-down"></i></div>
+                <div class="res-content"><p>Use planners or digital calendars to schedule school requirements, study sessions, and intentional personal relaxation time.</p></div>
+            </div>
+            <div class="resource-card glass-card">
+                <div class="res-title"><h4>Positive Affirmations</h4><i class="fa-solid fa-chevron-down"></i></div>
+                <div class="res-content"><p>Replace self-critical loops with encouraging perspectives: 'I am learning at my own pace, and my worth is not defined solely by grades.'</p></div>
+            </div>
+        </div>
+
+        <div class="section-header" style="margin-top: 2rem; margin-bottom: 1rem;">
+            <h2>Daily Wellness Checklist</h2>
+            <p>Each day brings a fresh checklist to support your wellbeing. Progress saves automatically.</p>
+            <p id="checklist-date-label" style="margin-top: 0.4rem; font-weight: 600; color: var(--accent);"></p>
+        </div>
+        <div class="checklist-container glass-card">
+            <ul class="checklist-items"></ul>
+        </div>
+    </section>
+
+    <section class="section-container">
+        </div>
+        <div class="history-section" style="margin-top: 2rem;">
+            <div class="section-header" style="margin-bottom: 1rem;">
+                <h2>Assessment History</h2>
+                <p>Your recent screening results are saved here for easy review.</p>
+            </div>
+            <div id="assessment-history" class="history-list"></div>
+        </div>
+    </section>
+
+    <!-- Daily Mood Tracker -->
+    <section id="tracker" class="section-container alt-bg">
+        <div class="section-header">
+            <h2>Daily Mood Tracker</h2>
+            <p>Log how you are feeling today to receive motivational insight</p>
+        </div>
+        <div class="tracker-card glass-card">
+            <div class="mood-selectors">
+                <button class="mood-btn" data-mood="great" data-quote="Fantastic energy! Keep channeling this positivity into your studies and hobbies today.">😀</button>
+                <button class="mood-btn" data-mood="good" data-quote="Wonderful! Steady progress builds magnificent achievements. Keep up the great flow.">😊</button>
+                <button class="mood-btn" data-mood="neutral" data-quote="A balanced day is a peaceful day. Take time to check in with yourself and breathe.">😐</button>
+                <button class="mood-btn" data-mood="low" data-quote="It's completely okay to have low-energy days. Be gentle with yourself and take small steps.">😔</button>
+                <button class="mood-btn" data-mood="sad" data-quote="Your feelings are valid. Don't hesitate to lean on a friend, family member, or school counselor.">😢</button>
+            </div>
+            <div id="mood-feedback" class="mood-feedback-box">
+                <p>Select your current mood above to display your personalized daily reflection quote.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-container">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know about our mental health awareness platform</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item glass-card">
+                <div class="faq-question"><h4>What is Mental Well-being?</h4><i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer"><p>Mental well-being is a state of psychological wellness where an individual realizes their own abilities, can cope with normal stresses of student life, can work productively, and contributes to their community.</p></div>
+            </div>
+            <div class="faq-item glass-card">
+                <div class="faq-question"><h4>How does the assessment work?</h4><i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer"><p>The assessment analyzes Likert-scale questionnaire responses across stress, sleep, motivation, socialization, and emotional regulation parameters to categorize current mental health balance.</p></div>
+            </div>
+            <div class="faq-item glass-card">
+                <div class="faq-question"><h4>Is my information confidential?</h4><i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer"><p>Yes, absolutely. All responses and scores are processed locally within your browser session or secure local storage. No personal diagnostic profiles are transmitted without consent.</p></div>
+            </div>
+            <div class="faq-item glass-card">
+                <div class="faq-question"><h4>Does this website diagnose mental illness?</h4><i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer"><p>No. This web portal is built strictly for educational self-awareness, screening orientation, and wellness tips. It is not a clinical instrument and does not replace certified psychological evaluations.</p></div>
+            </div>
+            <div class="faq-item glass-card">
+                <div class="faq-question"><h4>How can I seek professional help?</h4><i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer"><p>Students experiencing severe stress or mental distress should reach out directly to their school guidance counselor, campus health clinic, or licensed mental health practitioners.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disclaimer Banner -->
+    <section class="disclaimer-banner">
+        <div class="disclaimer-content">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <p><strong>Disclaimer:</strong> This website is designed only for educational purposes and mental well-being awareness. It does not diagnose mental illnesses and should not replace licensed mental health professionals. If you are experiencing severe emotional distress, please seek assistance from your school's guidance counselor or a qualified mental health professional.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3><i class="fa-solid fa-brain"></i> MindPulse AI</h3>
+                <p>Development of an AI-Powered Mental Well-being Assessment Website for Senior High School Students.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MindPulse AI. Student Mental Wellness Assessment Platform from Sabahis Comprehensive High School. All Rights Reserved.</p>
+            <p style="margin-top: 0.5rem; color: var(--text-muted);">Created by Group 2, PR2</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
